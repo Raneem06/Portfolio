@@ -72,13 +72,13 @@ html {
 }
 
 #hero p {
-  font-size: 1.6rem;
+  font-size: 1.8rem;
   margin-top: 1rem;
 }
 
 /* Arrow */
 .arrow {
-  margin-top: 4rem;
+  margin-top: 9rem;
 }
 
 .arrow span {
@@ -236,6 +236,7 @@ html {
 #contact {
   background: #f8f9fc;
   padding: 8rem 2rem;
+  margin-top: 12px;
 }
 
 #contact .section-title {
